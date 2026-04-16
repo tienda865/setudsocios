@@ -1,4 +1,4 @@
-<img src="https://github.com/sociosdigitalespro/setup-socios/blob/main/assets/banner.jpg" alt="SetupOrion">
+<img src="https://github.com/tienda865/setudsocios/blob/main/assets/banner.jpg" alt="SetupOrion">
 
 <p align="center">
   Este autoinstalador es una solución <b>100% gratuita</b>, con el objetivo de ayudar a toda la comunidad a instalar las principales herramientas del mercado de Automatizaciones/Marketing en su servidor.
@@ -31,7 +31,7 @@
 <p>Solo ejecuta este código en la terminal de tu servidor:</p>
 
 ```
-bash <(curl -SSL https://raw.githubusercontent.com/sociosdigitalespro/setup-socios/refs/heads/main/Setup)
+bash <(curl -SSL https://raw.githubusercontent.com/tienda865/setudsocios/refs/heads/main/Setup)
 ```
 
 <p>Después, espera unos momentos mientras el script se inicia y finalmente instala las herramientas que desees.</p>
